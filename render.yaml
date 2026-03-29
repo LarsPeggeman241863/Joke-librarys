@@ -1,0 +1,6 @@
+services:
+  - type: worker
+    name: ticket-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python ticket_bot.py
